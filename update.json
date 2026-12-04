@@ -1,6 +1,6 @@
 {
-	"version": "Blobmoji 18, Release 1",
-	"versionCode": 29,
-	"zipUrl": "https://github.com/DavidBerdik/blobmoji/releases/download/18-r1/Blobmoji-18-Release-1.zip",
+	"version": "Blobmoji 18, Release 2",
+	"versionCode": 30,
+	"zipUrl": "https://github.com/DavidBerdik/blobmoji/releases/download/18-r2/Blobmoji-18-Release-2.zip",
 	"changelog": "https://raw.githubusercontent.com/DavidBerdik/blobmoji-magisk/master/changelog.md"
 }
